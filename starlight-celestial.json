@@ -1,0 +1,158 @@
+{
+  "name": "✦ ST★RLIGHT ♡ — Celestial Edition",
+  "description": "Pure black and white companion theme for Pocket Dreamland",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Starlight",
+      "id": "0"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": [
+      "#000000"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#000000"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#000000"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#000000"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#000000"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#000000"
+    ],
+    "BACKGROUND_BASE_LOWEST": [
+      "#000000"
+    ],
+    "BACKGROUND_BASE_LOWER": [
+      "#000000"
+    ],
+    "BACKGROUND_BASE_LOW": [
+      "#000000"
+    ],
+    "CHAT_BACKGROUND": [
+      "#000000"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#000000"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#000000"
+    ],
+    "HOME_BACKGROUND": [
+      "#000000"
+    ],
+    "BACKGROUND_SURFACE_HIGH": [
+      "#0A0A0A"
+    ],
+    "BACKGROUND_SURFACE_HIGHER": [
+      "#0A0A0A"
+    ],
+    "BACKGROUND_SURFACE_HIGHEST": [
+      "#0A0A0A"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#0A0A0A"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#0A0A0A"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#0A0A0A"
+    ],
+    "INPUT_BACKGROUND": [
+      "#0A0A0A"
+    ],
+    "EMBED_BACKGROUND": [
+      "#0A0A0A"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#1A1A1A"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#1A1A1A"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#1A1A1A"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#1A1A1A"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#262626"
+    ],
+    "BORDER_FAINT": [
+      "#262626"
+    ],
+    "BORDER_SUBTLE": [
+      "#262626"
+    ],
+    "BORDER_NORMAL": [
+      "#262626"
+    ],
+    "TEXT_NORMAL": [
+      "#FFFFFF"
+    ],
+    "TEXT_DEFAULT": [
+      "#FFFFFF"
+    ],
+    "HEADER_PRIMARY": [
+      "#FFFFFF"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#FFFFFF"
+    ],
+    "TEXT_LINK": [
+      "#FFFFFF"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#FFFFFF"
+    ],
+    "ICON_PRIMARY": [
+      "#FFFFFF"
+    ],
+    "TEXT_MUTED": [
+      "#B3B3B3"
+    ],
+    "TEXT_SECONDARY": [
+      "#B3B3B3"
+    ],
+    "HEADER_SECONDARY": [
+      "#B3B3B3"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#B3B3B3"
+    ],
+    "ICON_SECONDARY": [
+      "#B3B3B3"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#777777"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#FFFFFF",
+    "PRIMARY_200": "#E6E6E6",
+    "PRIMARY_300": "#B3B3B3",
+    "PRIMARY_400": "#999999",
+    "PRIMARY_500": "#666666",
+    "PRIMARY_600": "#1A1A1A",
+    "PRIMARY_630": "#0A0A0A",
+    "PRIMARY_660": "#0A0A0A",
+    "PRIMARY_700": "#000000",
+    "PRIMARY_730": "#000000",
+    "PRIMARY_760": "#000000",
+    "PRIMARY_800": "#000000",
+    "PRIMARY_900": "#000000",
+    "BRAND_500": "#404040",
+    "BRAND_560": "#333333",
+    "BRAND_600": "#262626"
+  }
+}
